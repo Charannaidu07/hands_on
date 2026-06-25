@@ -1,0 +1,14 @@
+C:\Users\chara\projects\cognizent\hands_on\src\HandsOn.Algorithms\bin\Debug\net10.0\HandsOn.Algorithms.exe
+C:\Users\chara\projects\cognizent\hands_on\src\HandsOn.Algorithms\bin\Debug\net10.0\HandsOn.Algorithms.deps.json
+C:\Users\chara\projects\cognizent\hands_on\src\HandsOn.Algorithms\bin\Debug\net10.0\HandsOn.Algorithms.runtimeconfig.json
+C:\Users\chara\projects\cognizent\hands_on\src\HandsOn.Algorithms\bin\Debug\net10.0\HandsOn.Algorithms.dll
+C:\Users\chara\projects\cognizent\hands_on\src\HandsOn.Algorithms\bin\Debug\net10.0\HandsOn.Algorithms.pdb
+C:\Users\chara\projects\cognizent\hands_on\src\HandsOn.Algorithms\obj\Debug\net10.0\HandsOn.Algorithms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chara\projects\cognizent\hands_on\src\HandsOn.Algorithms\obj\Debug\net10.0\HandsOn.Algorithms.AssemblyInfoInputs.cache
+C:\Users\chara\projects\cognizent\hands_on\src\HandsOn.Algorithms\obj\Debug\net10.0\HandsOn.Algorithms.AssemblyInfo.cs
+C:\Users\chara\projects\cognizent\hands_on\src\HandsOn.Algorithms\obj\Debug\net10.0\HandsOn.Algorithms.csproj.CoreCompileInputs.cache
+C:\Users\chara\projects\cognizent\hands_on\src\HandsOn.Algorithms\obj\Debug\net10.0\HandsOn.Algorithms.dll
+C:\Users\chara\projects\cognizent\hands_on\src\HandsOn.Algorithms\obj\Debug\net10.0\refint\HandsOn.Algorithms.dll
+C:\Users\chara\projects\cognizent\hands_on\src\HandsOn.Algorithms\obj\Debug\net10.0\HandsOn.Algorithms.pdb
+C:\Users\chara\projects\cognizent\hands_on\src\HandsOn.Algorithms\obj\Debug\net10.0\HandsOn.Algorithms.genruntimeconfig.cache
+C:\Users\chara\projects\cognizent\hands_on\src\HandsOn.Algorithms\obj\Debug\net10.0\ref\HandsOn.Algorithms.dll

@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HandsOn.Algorithms/HandsOn.Algorithms.csproj" />
+    <Project Path="src/HandsOn.Core/HandsOn.Core.csproj" />
+    <Project Path="src/HandsOn.DesignPatterns/HandsOn.DesignPatterns.csproj" />
+    <Project Path="src/HandsOn.Infrastructure/HandsOn.Infrastructure.csproj" />
+    <Project Path="src/HandsOn.WebApi/HandsOn.WebApi.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HandsOn.Tests/HandsOn.Tests.csproj" />
+  </Folder>
+</Solution>
